@@ -1,0 +1,10 @@
+x <span class="hljs-operator">&lt;-</span> <span class="hljs-string">r&quot;(C:\)&quot;</span>
+y <span class="hljs-operator">&lt;-</span> <span class="hljs-number">1</span>
+p <span class="hljs-operator">&lt;-</span> <span class="hljs-string">R&#x27;[a\]&#x27;</span>
+z <span class="hljs-operator">&lt;-</span> <span class="hljs-number">2</span>
+q <span class="hljs-operator">&lt;-</span> <span class="hljs-string">r&quot;-(\)-&quot;</span>
+w <span class="hljs-operator">&lt;-</span> <span class="hljs-number">3</span>
+s <span class="hljs-operator">&lt;-</span> <span class="hljs-string">r&quot;{a\\}&quot;</span>
+t <span class="hljs-operator">&lt;-</span> <span class="hljs-string">&quot;a\&quot;b&quot;</span>
+u <span class="hljs-operator">&lt;-</span> <span class="hljs-string">&#x27;a\&#x27;b&#x27;</span>
+v <span class="hljs-operator">&lt;-</span> <span class="hljs-number">4</span>

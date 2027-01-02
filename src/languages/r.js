@@ -126,7 +126,6 @@ export default function(hljs) {
 
       {
         scope: 'string',
-        contains: [ hljs.BACKSLASH_ESCAPE ],
         variants: [
           hljs.END_SAME_AS_BEGIN({
             begin: /[rR]"(-*)\(/,
@@ -155,10 +154,12 @@ export default function(hljs) {
           {
             begin: '"',
             end: '"',
+            contains: [ hljs.BACKSLASH_ESCAPE ]
           },
           {
             begin: "'",
             end: "'",
+            contains: [ hljs.BACKSLASH_ESCAPE ]
           }
         ],
       },
